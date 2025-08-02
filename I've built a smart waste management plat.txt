@@ -1,0 +1,17 @@
+I've built a smart waste management platform called EcoWaste with the following features:
+
+✓ Complete authentication system with Replit login
+✓ Real-time dustbin monitoring dashboard with WebSocket updates
+✓ Interactive map showing dustbin locations and status
+✓ Analytics dashboard with performance metrics
+✓ Admin panel for managing dustbins and users
+✓ Alert system for full bins and maintenance needs
+
+The application includes:
+
+Landing page for new users
+Dashboard with live stats and alerts
+Map view with dustbin finder
+Analytics with collection efficiency metrics
+Admin controls for dustbin management
+How does the application look and feel? Are you able to navigate through the different pages? Does the layout and functionality meet your expectations for a waste management platform?
